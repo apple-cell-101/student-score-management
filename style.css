@@ -1,0 +1,48 @@
+
+body {
+    background-color: #f5f6fa;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    font-weight: bold;
+    color: #26364a;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+table {
+    vertical-align: middle !important;
+}
+
+th {
+    padding: 14px !important;
+}
+
+td {
+    padding: 12px !important;
+}
+
+.editable {
+    cursor: pointer;
+    background-color: #fffbea !important;
+}
+
+.editable:hover {
+    background-color: #fff0bd !important;
+}
+
+.total {
+    font-weight: bold;
+}
+
+.grade {
+    font-weight: bold;
+}
+
+input {
+    min-width: 70px;
+}
